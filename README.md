@@ -16,6 +16,14 @@ npx tsc --noEmit  # typecheck only
 
 There is no backend. Modules and saves live in the browser's local storage.
 
+## Start a new project from this repository
+
+This repository is a GitHub template. On GitHub, press **Use this template** to make your own copy.
+
+In Freebuff, press **New project**, then **GitHub**. Pick this repository and press **Use repository**. Freebuff then opens a new workspace with the engine source and the sample module.
+
+The built-in Freebuff **Template** picker has a fixed list. It cannot list this engine. Use the GitHub route to start a new project with it.
+
 ## What is in the app
 
 - **Toolset** — 3D stage; Select, Paint, Raise, Lower and Block tile tools; place and drag objects; undo and redo (buttons or Ctrl+Z / Ctrl+Shift+Z); Inspector; script editor; conversations; 2DA tables; module library; `.odyssey.json` export and import.
